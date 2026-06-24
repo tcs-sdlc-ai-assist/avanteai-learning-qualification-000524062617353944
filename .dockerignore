@@ -1,0 +1,37 @@
+.git
+.gitignore
+.env
+.env.*
+!.env.example
+
+# Frontend is a separate component
+Frontend/
+
+# IDE / OS
+.vs/
+.vscode/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+
+# Build output
+**/bin/
+**/obj/
+**/out/
+**/publish/
+
+# Docker
+docker-compose.yml
+docker-compose*.yml
+Dockerfile
+.dockerignore
+
+# Docs
+README.md
+*.md
+!.env.example
+
+# Coverage / test
+**/TestResults/
+**/coverage/
